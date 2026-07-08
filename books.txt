@@ -1,0 +1,35 @@
+101
+Clean Code
+Robert C.Martin
+Prentice Hall
+464
+4999
+221
+102
+The Pregmatic Programmer
+Andrew Hunt & David Thomas
+Addison-Wesley
+352
+4299
+221
+103
+C++ Primer
+Stanley B. Lippman
+Addison-Wesley
+976
+6999
+221
+104
+Introduction to Algorithms
+Thomas H. Cormen
+MIT Press
+1312
+8999
+221
+105
+Head First Java
+Kathy Sierra & Bert Bates
+O'Reilly Media
+688
+5499
+221
